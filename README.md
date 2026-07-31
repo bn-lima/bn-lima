@@ -28,7 +28,8 @@ I’m continuously improving my problem-solving skills, writing cleaner code, an
 - 🗄️ PostgreSQL database modeling  
 - 🔄 REST API development with Django REST Framework  
 - 🧩 Clean project structure & best practices  
-- 📦 Migration handling & database management  
+- 📦 Migration handling & database management
+- 🐳 Containerization with Docker  
 - 🧠 Constant learning & technical evolution  
 - 🚀 Building foundations for long-term scalable systems  
 
